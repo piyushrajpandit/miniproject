@@ -1,0 +1,66 @@
+{
+  "config": {
+    "singleConfirmThreshold": 0.90,
+    "singleConfirmMargin": 0.05,
+    "minCandidateThreshold": 0.60,
+    "boilerplateTokens": [
+      "tablets", "tablet", "tab", "tabs", "capsules", "capsule", "cap", "caps",
+      "syrup", "suspension", "oral", "solution", "drops", "ip", "bp", "usp",
+      "ltd", "limited", "pvt", "private", "pharma", "pharmaceuticals",
+      "laboratories", "labs", "india", "healthcare", "mfg", "exp", "batch",
+      "mrp", "incl", "taxes", "rx", "only", "schedule", "warning", "store",
+      "cool", "dry", "place", "keep", "reach", "children", "each", "film",
+      "coated", "uncoated", "contains", "eq", "equivalent", "strip"
+    ]
+  },
+  "cases": [
+    {
+      "name": "noisy_strip_testamol",
+      "ocrText": "Rx TESTAMOL 500 mg Tablets IP\nMfg. Demo Pharma Pvt Ltd\nBatch 99A Exp 12/2027",
+      "expectedOutcome": "single_confirm",
+      "expectedTopId": "MED_TESTAMOL_500"
+    },
+    {
+      "name": "ocr_typo_demovir",
+      "ocrText": "DEMOVLR 200 CAPSULES\nEach capsule contains Pseudovir 200mg",
+      "expectedOutcome": "single_confirm",
+      "expectedTopId": "MED_DEMOVIR_200"
+    },
+    {
+      "name": "punctuation_and_diacritics",
+      "ocrText": "Fictízol-D!! 40 mg Tablet\nStore in cool dry place",
+      "expectedOutcome": "single_confirm",
+      "expectedTopId": "MED_FICTIZOL_40"
+    },
+    {
+      "name": "hyphenated_brand_samplepro",
+      "ocrText": "SMP-PRO 10mg\nMockostatin Tablets IP",
+      "expectedOutcome": "single_confirm",
+      "expectedTopId": "MED_SAMPLEPRO_10"
+    },
+    {
+      "name": "ambiguous_partial_top3",
+      "ocrText": "Testam Demo",
+      "expectedOutcome": "top3",
+      "expectedTopIdsContain": ["MED_TESTAMOL_500", "MED_DEMOVIR_200"]
+    },
+    {
+      "name": "not_in_database_unrelated",
+      "ocrText": "Golden Butter Biscuits 250g Net Weight Best Before 6 Months",
+      "expectedOutcome": "not_found",
+      "expectedTopId": null
+    },
+    {
+      "name": "boilerplate_only_not_found",
+      "ocrText": "500 mg Tablets IP Mfg Pvt Ltd Batch 123 Exp 2028",
+      "expectedOutcome": "not_found",
+      "expectedTopId": null
+    },
+    {
+      "name": "syrup_trialsyr_strip",
+      "ocrText": "TRIALSYR 100 Oral Syrup\n100 mg/5 ml Samplecillin",
+      "expectedOutcome": "single_confirm",
+      "expectedTopId": "MED_TRIALSYR_100"
+    }
+  ]
+}

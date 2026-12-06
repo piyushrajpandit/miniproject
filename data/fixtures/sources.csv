@@ -1,0 +1,5 @@
+id,title,publisher,url,accessed_on,section
+SRC_FIXTURE_01,"Fictional Sample Monograph A (Demo Fixture Only)","AushadhiMitra Fixture Corpus","https://example.invalid/fixtures/monograph-a",2026-01-01,"Section 1.1 Demo Guidance"
+SRC_FIXTURE_02,"Fictional Sample Monograph B (Demo Fixture Only)","AushadhiMitra Fixture Corpus","https://example.invalid/fixtures/monograph-b",2026-01-01,"Section 2.4 Demo Precautions"
+SRC_FIXTURE_03,"Fictional Sample Interaction Compendium (Demo Fixture Only)","AushadhiMitra Fixture Corpus","https://example.invalid/fixtures/compendium-c",2026-01-01,"Section 4.2 Demo Pairings"
+SRC_FIXTURE_04,"Fictional Sample Pediatric/General Fixture Sheet (Demo Fixture Only)","AushadhiMitra Fixture Corpus","https://example.invalid/fixtures/sheet-d",2026-01-01,"Section 3.0 Demo Label"

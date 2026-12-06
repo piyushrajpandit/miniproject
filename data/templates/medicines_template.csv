@@ -1,0 +1,2 @@
+id,brand_names,molecule,strength,form,purpose_en,purpose_kn,timing_en,timing_kn,precautions_en,precautions_kn,warning_signs_en,warning_signs_kn,source_ids,review_status,reviewed_by,reviewed_at
+MED_EXAMPLE_01,"ExampleBrand 500|ExampleBrand-DS",ExampleMolecule,500 mg,Tablet,"[Team-verified plain English purpose]","[Team-verified Kannada purpose]","[Team-verified English timing]","[Team-verified Kannada timing]","[Precaution 1]|[Precaution 2]","[Kannada Precaution 1]|[Kannada Precaution 2]","[Warning 1]|[Warning 2]","[Kannada Warning 1]|[Kannada Warning 2]",SRC_01,DRAFT,"",""

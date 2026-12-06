@@ -1,0 +1,6 @@
+{
+  "name": "AushadhiMitra",
+  "description": "Voice-based multilingual (Kannada & English) medicine information assistant with on-device OCR, curated medical database grounding, and deterministic interaction checks.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

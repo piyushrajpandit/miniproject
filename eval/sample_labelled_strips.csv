@@ -1,0 +1,10 @@
+sample_id,image_label,ocr_text,expected_medicine_id
+EVAL_01,strip_testamol_clear,"Rx TESTAMOL 500 mg Tablets IP Mfg Demo Pharma Batch 12A",MED_TESTAMOL_500
+EVAL_02,strip_demovir_typo,"DEMOVLR 200 CAPSULES Pseudovir 200mg",MED_DEMOVIR_200
+EVAL_03,strip_samplepro,"SMP-PRO 10mg Mockostatin Tablets",MED_SAMPLEPRO_10
+EVAL_04,strip_fictizol,"FICTIZOL-D 40 mg Testoprazole",MED_FICTIZOL_40
+EVAL_05,strip_placebix,"PLACEBIX 25 mg Demopril Tablets",MED_PLACEBIX_25
+EVAL_06,strip_dummycare,"DUMMYCARE 5 mg Fictilodipine",MED_DUMMYCARE_5
+EVAL_07,bottle_trialsyr,"TRIALSYR 100 Oral Syrup Samplecillin 100 mg/5 ml",MED_TRIALSYR_100
+EVAL_08,strip_vectortab,"VECTORTAB 50 mg Notrealformin",MED_VECTORTAB_50
+EVAL_09,non_medicine_foil,"Fresh Mint Candies 50g Sugar Free",NOT_IN_DB

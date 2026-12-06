@@ -1,0 +1,378 @@
+{
+  "build_mode": "debug",
+  "sources": [
+    {
+      "id": "SRC_FIXTURE_01",
+      "title": "Fictional Sample Monograph A (Demo Fixture Only)",
+      "publisher": "AushadhiMitra Fixture Corpus",
+      "url": "https://example.invalid/fixtures/monograph-a",
+      "accessed_on": "2026-01-01",
+      "section": "Section 1.1 Demo Guidance"
+    },
+    {
+      "id": "SRC_FIXTURE_02",
+      "title": "Fictional Sample Monograph B (Demo Fixture Only)",
+      "publisher": "AushadhiMitra Fixture Corpus",
+      "url": "https://example.invalid/fixtures/monograph-b",
+      "accessed_on": "2026-01-01",
+      "section": "Section 2.4 Demo Precautions"
+    },
+    {
+      "id": "SRC_FIXTURE_03",
+      "title": "Fictional Sample Interaction Compendium (Demo Fixture Only)",
+      "publisher": "AushadhiMitra Fixture Corpus",
+      "url": "https://example.invalid/fixtures/compendium-c",
+      "accessed_on": "2026-01-01",
+      "section": "Section 4.2 Demo Pairings"
+    },
+    {
+      "id": "SRC_FIXTURE_04",
+      "title": "Fictional Sample Pediatric/General Fixture Sheet (Demo Fixture Only)",
+      "publisher": "AushadhiMitra Fixture Corpus",
+      "url": "https://example.invalid/fixtures/sheet-d",
+      "accessed_on": "2026-01-01",
+      "section": "Section 3.0 Demo Label"
+    }
+  ],
+  "medicines": [
+    {
+      "id": "MED_TESTAMOL_500",
+      "brand_names": [
+        "Testamol 500",
+        "Testamol-DS"
+      ],
+      "molecule": "Fictimol",
+      "strength": "500 mg",
+      "form": "Tablet",
+      "purpose_en": "Fictional sample fixture: used in demo scenarios for temporary feverish or mild ache relief.",
+      "purpose_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ದಾಖಲೆ: ತಾತ್ಕಾಲಿಕ ಜ್ವರ ಅಥವಾ ಸೌಮ್ಯ ನೋವಿನ ಉಪಶಮನದ ಡೆಮೊ ಉದಾಹರಣೆ.",
+      "timing_en": "Fictional sample timing: take 1 tablet after food with water as written on your label, leaving 6 hours between doses.",
+      "timing_kn": "ಕಾಲ್ಪನಿಕ ಸಮಯ ಮಾಹಿತಿ: ನಿಮ್ಮ ಲೇಬಲ್‌ನಲ್ಲಿ ಬರೆದಂತೆ ಊಟದ ನಂತರ ನೀರಿನೊಂದಿಗೆ 1 ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ, ಡೋಸ್‌ಗಳ ನಡುವೆ 6 ಗಂಟೆ ಅಂತರವಿರಲಿ.",
+      "precautions_en": [
+        "Do not exceed 4 tablets in 24 hours in this sample record.",
+        "Check other labels so you do not double-count Fictimol."
+      ],
+      "precautions_kn": [
+        "ಈ ಮಾದರಿ ದಾಖಲೆಯಲ್ಲಿ 24 ಗಂಟೆಗಳಲ್ಲಿ 4 ಮಾತ್ರೆಗಳಿಗಿಂತ ಹೆಚ್ಚು ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ.",
+        "Fictimol ಎರಡು ಬಾರಿ ಆಗದಂತೆ ಇತರ ಲೇಬಲ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+      ],
+      "warning_signs_en": [
+        "Seek urgent medical help if skin rash, swelling, or yellowing of eyes appears.",
+        "Stop and consult a doctor if symptoms last more than 3 days."
+      ],
+      "warning_signs_kn": [
+        "ಚರ್ಮದ ದದ್ದು, ಊತ ಅಥವಾ ಕಣ್ಣು ಹಳದಿಯಾಗುವುದು ಕಂಡರೆ ತಕ್ಷಣ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "3 ದಿನಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ಲಕ್ಷಣಗಳು ಇದ್ದರೆ ವೈದ್ಯರನ್ನು ಕೇಳಿ."
+      ],
+      "source_ids": [
+        "SRC_FIXTURE_01"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE",
+      "reviewed_by": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "MED_DEMOVIR_200",
+      "brand_names": [
+        "Demovir 200",
+        "Demovir"
+      ],
+      "molecule": "Pseudovir",
+      "strength": "200 mg",
+      "form": "Capsule",
+      "purpose_en": "Fictional sample fixture: used in demo scenarios for targeted course-based microbial support.",
+      "purpose_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ದಾಖಲೆ: ನಿಗದಿತ ಅವಧಿಯ ಡೆಮೊ ಕೋರ್ಸ್ ಉದಾಹರಣೆ.",
+      "timing_en": "Fictional sample timing: take 1 capsule twice daily at 12 hour intervals with a full glass of water.",
+      "timing_kn": "ಕಾಲ್ಪನಿಕ ಸಮಯ ಮಾಹಿತಿ: ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ 12 ಗಂಟೆಗಳ ಅಂತರದಲ್ಲಿ ಒಂದು ಲೋಟ ನೀರಿನೊಂದಿಗೆ 1 ಕ್ಯಾಪ್ಸೂಲ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "precautions_en": [
+        "Complete the printed course duration shown on the prescription.",
+        "Store capsules in a cool dry place away from sunlight."
+      ],
+      "precautions_kn": [
+        "ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್‌ನಲ್ಲಿ ತೋರಿಸಿದ ಸಂಪೂರ್ಣ ಅವಧಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.",
+        "ಕ್ಯಾಪ್ಸೂಲ್‌ಗಳನ್ನು ಸೂರ್ಯನ ಬೆಳಕಿನಿಂದ ದೂರ ತಂಪಾದ ಒಣ ಸ್ಥಳದಲ್ಲಿ ಇರಿಸಿ."
+      ],
+      "warning_signs_en": [
+        "Seek medical advice promptly if severe dizziness or breathing trouble occurs.",
+        "Report persistent stomach upset to your pharmacist or doctor."
+      ],
+      "warning_signs_kn": [
+        "ತೀವ್ರ ತಲೆಸುತ್ತು ಅಥವಾ ಉಸಿರಾಟದ ತೊಂದರೆ ಕಂಡರೆ ತಕ್ಷಣ ವೈದ್ಯರ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+        "ನಿರಂತರ ಹೊಟ್ಟೆ ಅಸೌಕರ್ಯವನ್ನು ನಿಮ್ಮ ವೈದ್ಯರಿಗೆ ತಿಳಿಸಿ."
+      ],
+      "source_ids": [
+        "SRC_FIXTURE_02"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE",
+      "reviewed_by": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "MED_SAMPLEPRO_10",
+      "brand_names": [
+        "Samplepro 10",
+        "Smp-Pro"
+      ],
+      "molecule": "Mockostatin",
+      "strength": "10 mg",
+      "form": "Tablet",
+      "purpose_en": "Fictional sample fixture: used in demo scenarios for daily evening lipid balance.",
+      "purpose_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ದಾಖಲೆ: ದೈನಂದಿನ ಸಂಜೆ ಸಮತೋಲನದ ಡೆಮೊ ಉದಾಹರಣೆ.",
+      "timing_en": "Fictional sample timing: take 1 tablet once every night before sleep.",
+      "timing_kn": "ಕಾಲ್ಪನಿಕ ಸಮಯ ಮಾಹಿತಿ: ಪ್ರತಿದಿನ ರಾತ್ರಿ ಮಲಗುವ ಮೊದಲು 1 ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "precautions_en": [
+        "Avoid grapefruit juice while testing this fictional sample entry.",
+        "Keep regular follow-up checkups scheduled by your clinic."
+      ],
+      "precautions_kn": [
+        "ಈ ಕಾಲ್ಪನಿಕ ಮಾದರಿ ನಮೂದನ್ನು ಪರೀಕ್ಷಿಸುವಾಗ ದ್ರಾಕ್ಷಿ ರಸವನ್ನು ತಪ್ಪಿಸಿ.",
+        "ನಿಮ್ಮ ಕ್ಲಿನಿಕ್ ನಿಗದಿಪಡಿಸಿದ ನಿಯಮಿತ ತಪಾಸಣೆಗಳನ್ನು ಮುಂದುವರಿಸಿ."
+      ],
+      "warning_signs_en": [
+        "Report unexplained muscle pain or unusual tiredness to your doctor.",
+        "Seek help if dark-colored urine is noticed."
+      ],
+      "warning_signs_kn": [
+        "ಕಾರಣವಿಲ್ಲದ ಸ್ನಾಯು ನೋವು ಅಥವಾ ಅತಿಯಾದ ಆಯಾಸ ಕಂಡರೆ ವೈದ್ಯರಿಗೆ ತಿಳಿಸಿ.",
+        "ಗಾಢ ಬಣ್ಣದ ಮೂತ್ರ ಕಂಡರೆ ವೈದ್ಯರ ಸಹಾಯ ಪಡೆಯಿರಿ."
+      ],
+      "source_ids": [
+        "SRC_FIXTURE_01"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE",
+      "reviewed_by": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "MED_FICTIZOL_40",
+      "brand_names": [
+        "Fictizol 40",
+        "Fictizol-D"
+      ],
+      "molecule": "Testoprazole",
+      "strength": "40 mg",
+      "form": "Tablet",
+      "purpose_en": "Fictional sample fixture: used in demo scenarios for reducing excess stomach acidity.",
+      "purpose_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ದಾಖಲೆ: ಹೊಟ್ಟೆಯ ಹೆಚ್ಚುವರಿ ಆಮ್ಲೀಯತೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುವ ಡೆಮೊ ಉದಾಹರಣೆ.",
+      "timing_en": "Fictional sample timing: swallow 1 tablet whole 30 minutes before breakfast.",
+      "timing_kn": "ಕಾಲ್ಪನಿಕ ಸಮಯ ಮಾಹಿತಿ: ಉಪಹಾರಕ್ಕೆ 30 ನಿಮಿಷಗಳ ಮೊದಲು 1 ಮಾತ್ರೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನುಂಗಿ.",
+      "precautions_en": [
+        "Do not crush or chew the tablet in this sample guide.",
+        "Inform your doctor if taking long-term daily acidity tablets."
+      ],
+      "precautions_kn": [
+        "ಈ ಮಾದರಿ ಮಾರ್ಗದರ್ಶಿಯಲ್ಲಿ ಮಾತ್ರೆಯನ್ನು ಪುಡಿ ಮಾಡಬೇಡಿ ಅಥವಾ ಅಗಿಯಬೇಡಿ.",
+        "ದೀರ್ಘಕಾಲದವರೆಗೆ ಪ್ರತಿದಿನ ಆಮ್ಲೀಯತೆ ಮಾತ್ರೆಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದ್ದರೆ ವೈದ್ಯರಿಗೆ ತಿಳಿಸಿ."
+      ],
+      "warning_signs_en": [
+        "Seek care if swallowing becomes painful or black stools appear.",
+        "Consult a doctor if symptoms persist beyond 14 days."
+      ],
+      "warning_signs_kn": [
+        "ನುಂಗುವಾಗ ನೋವು ಅಥವಾ ಕಪ್ಪು ಮಲ ಕಂಡರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "14 ದಿನಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ಲಕ್ಷಣಗಳು ಇದ್ದರೆ ವೈದ್ಯರ ಸಲಹೆ ಪಡೆಯಿರಿ."
+      ],
+      "source_ids": [
+        "SRC_FIXTURE_03"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE",
+      "reviewed_by": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "MED_PLACEBIX_25",
+      "brand_names": [
+        "Placebix 25",
+        "Placebix"
+      ],
+      "molecule": "Demopril",
+      "strength": "25 mg",
+      "form": "Tablet",
+      "purpose_en": "Fictional sample fixture: used in demo scenarios for steady blood-pressure support.",
+      "purpose_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ದಾಖಲೆ: ರಕ್ತದೊತ್ತಡ ಬೆಂಬಲದ ಡೆಮೊ ಉದಾಹರಣೆ.",
+      "timing_en": "Fictional sample timing: take 1 tablet at the same time each morning.",
+      "timing_kn": "ಕಾಲ್ಪನಿಕ ಸಮಯ ಮಾಹಿತಿ: ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಒಂದೇ ಸಮಯಕ್ಕೆ 1 ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "precautions_en": [
+        "Stand up slowly from sitting or lying down to prevent lightheadedness.",
+        "Do not skip scheduled pressure checks."
+      ],
+      "precautions_kn": [
+        "ತಲೆತಿರುಗುವಿಕೆ ತಪ್ಪಿಸಲು ಕುಳಿತುಕೊಂಡ ಅಥವಾ ಮಲಗಿದ ಸ್ಥಿತಿಯಿಂದ ನಿಧಾನವಾಗಿ ಎದ್ದೇಳಿ.",
+        "ನಿಗದಿತ ರಕ್ತದೊತ್ತಡ ತಪಾಸಣೆಗಳನ್ನು ತಪ್ಪಿಸಬೇಡಿ."
+      ],
+      "warning_signs_en": [
+        "Get urgent help if swelling of the lips, face, or throat occurs.",
+        "Tell your doctor if a persistent dry cough develops."
+      ],
+      "warning_signs_kn": [
+        "ತುಟಿಗಳು, ಮುಖ ಅಥವಾ ಗಂಟಲಿನಲ್ಲಿ ಊತ ಕಂಡರೆ ತಕ್ಷಣ ಸಹಾಯ ಪಡೆಯಿರಿ.",
+        "ನಿರಂತರ ಒಣ ಕೆಮ್ಮು ಬಂದರೆ ವೈದ್ಯರಿಗೆ ತಿಳಿಸಿ."
+      ],
+      "source_ids": [
+        "SRC_FIXTURE_02",
+        "SRC_FIXTURE_03"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE",
+      "reviewed_by": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "MED_DUMMYCARE_5",
+      "brand_names": [
+        "Dummycare 5",
+        "Dummycare"
+      ],
+      "molecule": "Fictilodipine",
+      "strength": "5 mg",
+      "form": "Tablet",
+      "purpose_en": "Fictional sample fixture: used in demo scenarios for vascular relaxation support.",
+      "purpose_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ದಾಖಲೆ: ರಕ್ತನಾಳ ಸಡಿಲಗೊಳಿಸುವ ಬೆಂಬಲದ ಡೆಮೊ ಉದಾಹರಣೆ.",
+      "timing_en": "Fictional sample timing: take 1 tablet once daily with or without food.",
+      "timing_kn": "ಕಾಲ್ಪನಿಕ ಸಮಯ ಮಾಹಿತಿ: ಆಹಾರದೊಂದಿಗೆ ಅಥವಾ ಆಹಾರವಿಲ್ಲದೆ ದಿನಕ್ಕೆ ಒಮ್ಮೆ 1 ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "precautions_en": [
+        "Do not stop abruptly without speaking to your doctor.",
+        "Check ankle comfort if standing for long periods."
+      ],
+      "precautions_kn": [
+        "ವೈದ್ಯರೊಂದಿಗೆ ಮಾತನಾಡದೆ ಹಠಾತ್ತನೆ ನಿಲ್ಲಿಸಬೇಡಿ.",
+        "ದೀರ್ಘಕಾಲ ನಿಂತಿದ್ದರೆ ಕಣಕಾಲುಗಳ ಆರಾಮವನ್ನು ಗಮನಿಸಿ."
+      ],
+      "warning_signs_en": [
+        "Seek medical attention if severe dizziness or chest discomfort occurs.",
+        "Report sudden ankle swelling to your clinic."
+      ],
+      "warning_signs_kn": [
+        "ತೀವ್ರ ತಲೆಸುತ್ತು ಅಥವಾ ಎದೆ ಅಸೌಕರ್ಯ ಕಂಡರೆ ವೈದ್ಯಕೀಯ ಸಹಾಯ ಪಡೆಯಿರಿ.",
+        "ಹಠಾತ್ ಕಣಕಾಲು ಊತವನ್ನು ನಿಮ್ಮ ಕ್ಲಿನಿಕ್‌ಗೆ ತಿಳಿಸಿ."
+      ],
+      "source_ids": [
+        "SRC_FIXTURE_01"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE",
+      "reviewed_by": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "MED_TRIALSYR_100",
+      "brand_names": [
+        "Trialsyr 100",
+        "Trialsyr"
+      ],
+      "molecule": "Samplecillin",
+      "strength": "100 mg/5 ml",
+      "form": "Syrup",
+      "purpose_en": "Fictional sample fixture: used in demo liquid-dose measurement scenarios.",
+      "purpose_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ದಾಖಲೆ: ದ್ರವ ಡೋಸ್ ಅಳತೆಯ ಡೆಮೊ ಉದಾಹರಣೆ.",
+      "timing_en": "Fictional sample timing: measure 5 ml with the provided dosing cup every 8 hours.",
+      "timing_kn": "ಕಾಲ್ಪನಿಕ ಸಮಯ ಮಾಹಿತಿ: ಪ್ರತಿ 8 ಗಂಟೆಗಳಿಗೊಮ್ಮೆ ನೀಡಲಾದ ಅಳತೆ ಕಪ್‌ನಿಂದ 5 ಮಿಲಿ ಅಳೆಯಿರಿ.",
+      "precautions_en": [
+        "Shake the bottle well before measuring each 5 ml dose.",
+        "Use the marked measuring cup rather than a household spoon."
+      ],
+      "precautions_kn": [
+        "ಪ್ರತಿ 5 ಮಿಲಿ ಡೋಸ್ ಅಳೆಯುವ ಮೊದಲು ಬಾಟಲಿಯನ್ನು ಚೆನ್ನಾಗಿ ಅಲ್ಲಾಡಿಸಿ.",
+        "ಮನೆಯ ಚಮಚದ ಬದಲು ಗುರುತಿಸಿದ ಅಳತೆ ಕಪ್ ಬಳಸಿ."
+      ],
+      "warning_signs_en": [
+        "Seek immediate help if breathing difficulty or hives develop.",
+        "Tell your doctor if severe diarrhea occurs."
+      ],
+      "warning_signs_kn": [
+        "ಉಸಿರಾಟದ ತೊಂದರೆ ಅಥವಾ ದದ್ದು ಕಂಡರೆ ತಕ್ಷಣ ಸಹಾಯ ಪಡೆಯಿರಿ.",
+        "ತೀವ್ರ ಭೇದಿ ಉಂಟಾದರೆ ವೈದ್ಯರಿಗೆ ತಿಳಿಸಿ."
+      ],
+      "source_ids": [
+        "SRC_FIXTURE_04"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE",
+      "reviewed_by": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "MED_VECTORTAB_50",
+      "brand_names": [
+        "Vectortab 50",
+        "Vectortab"
+      ],
+      "molecule": "Notrealformin",
+      "strength": "50 mg",
+      "form": "Tablet",
+      "purpose_en": "Fictional sample fixture: used in demo scenarios for mealtime sugar balance.",
+      "purpose_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ದಾಖಲೆ: ಊಟದ ಸಮಯದ ಸಕ್ಕರೆ ಸಮತೋಲನದ ಡೆಮೊ ಉದಾಹರಣೆ.",
+      "timing_en": "Fictional sample timing: take 1 tablet immediately with your evening meal.",
+      "timing_kn": "ಕಾಲ್ಪನಿಕ ಸಮಯ ಮಾಹಿತಿ: ನಿಮ್ಮ ರಾತ್ರಿ ಊಟದೊಂದಿಗೆ ತಕ್ಷಣ 1 ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "precautions_en": [
+        "Do not skip meals after taking this sample tablet.",
+        "Carry a small snack if travelling between meals."
+      ],
+      "precautions_kn": [
+        "ಈ ಮಾದರಿ ಮಾತ್ರೆ ತೆಗೆದುಕೊಂಡ ನಂತರ ಊಟವನ್ನು ಬಿಡಬೇಡಿ.",
+        "ಪ್ರಯಾಣದ ಸಮಯದಲ್ಲಿ ಸಣ್ಣ ತಿಂಡಿಯನ್ನು ಜೊತೆಗಿಟ್ಟುಕೊಳ್ಳಿ."
+      ],
+      "warning_signs_en": [
+        "Seek urgent help if shaking, cold sweats, or confusion occurs.",
+        "Contact your doctor if persistent nausea continues."
+      ],
+      "warning_signs_kn": [
+        "ನಡುಕ, ತಣ್ಣನೆಯ ಬೆವರು ಅಥವಾ ಗೊಂದಲ ಕಂಡರೆ ತಕ್ಷಣ ಸಹಾಯ ಪಡೆಯಿರಿ.",
+        "ನಿರಂತರ ವಾಕರಿಕೆ ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      ],
+      "source_ids": [
+        "SRC_FIXTURE_04"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE",
+      "reviewed_by": "",
+      "reviewed_at": ""
+    }
+  ],
+  "interactions": [
+    {
+      "id": "INT_FIXTURE_01",
+      "molecule_a": "Fictimol",
+      "molecule_b": "Pseudovir",
+      "severity": "major",
+      "plain_advice_en": "Fictional sample alert: combining Fictimol and Pseudovir in this demo may increase stress on processing organs. Ask your doctor or pharmacist before taking both together.",
+      "plain_advice_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ಎಚ್ಚರಿಕೆ: ಈ ಡೆಮೊದಲ್ಲಿ Fictimol ಮತ್ತು Pseudovir ಒಟ್ಟಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವುದರಿಂದ ಒತ್ತಡ ಹೆಚ್ಚಾಗಬಹುದು. ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಮೊದಲು ನಿಮ್ಮ ವೈದ್ಯರು ಅಥವಾ ಔಷಧಶಾಸ್ತ್ರಜ್ಞರನ್ನು ಕೇಳಿ.",
+      "source_ids": [
+        "SRC_FIXTURE_01"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE"
+    },
+    {
+      "id": "INT_FIXTURE_02",
+      "molecule_a": "Mockostatin",
+      "molecule_b": "Testoprazole",
+      "severity": "moderate",
+      "plain_advice_en": "Fictional sample alert: Testoprazole may change how Mockostatin is absorbed in this demo dataset. Check spacing with your pharmacist.",
+      "plain_advice_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ಎಚ್ಚರಿಕೆ: ಈ ಡೆಮೊ ಡೇಟಾಸೆಟ್‌ನಲ್ಲಿ Testoprazole, Mockostatin ಹೀರಿಕೊಳ್ಳುವಿಕೆಯನ್ನು ಬದಲಾಯಿಸಬಹುದು. ಸಮಯದ ಅಂತರವನ್ನು ಔಷಧಶಾಸ್ತ್ರಜ್ಞರೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+      "source_ids": [
+        "SRC_FIXTURE_03"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE"
+    },
+    {
+      "id": "INT_FIXTURE_03",
+      "molecule_a": "Demopril",
+      "molecule_b": "Fictilodipine",
+      "severity": "major",
+      "plain_advice_en": "Fictional sample alert: taking Demopril with Fictilodipine may lower pressure too much in this demo fixture. Monitor for dizziness and consult your doctor.",
+      "plain_advice_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ಎಚ್ಚರಿಕೆ: ಈ ಡೆಮೊದಲ್ಲಿ Demopril ಜೊತೆ Fictilodipine ತೆಗೆದುಕೊಳ್ಳುವುದರಿಂದ ಒತ್ತಡವು ತುಂಬಾ ಕಡಿಮೆಯಾಗಬಹುದು. ತಲೆಸುತ್ತು ಇದ್ದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+      "source_ids": [
+        "SRC_FIXTURE_02"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE"
+    },
+    {
+      "id": "INT_FIXTURE_04",
+      "molecule_a": "Samplecillin",
+      "molecule_b": "Notrealformin",
+      "severity": "moderate",
+      "plain_advice_en": "Fictional sample alert: Samplecillin and Notrealformin together may cause stomach discomfort in this demo pair. Ask your pharmacist about meal timing.",
+      "plain_advice_kn": "ಕಾಲ್ಪನಿಕ ಮಾದರಿ ಎಚ್ಚರಿಕೆ: ಈ ಡೆಮೊ ಜೋಡಿಯಲ್ಲಿ Samplecillin ಮತ್ತು Notrealformin ಒಟ್ಟಿಗೆ ಹೊಟ್ಟೆ ಅಸೌಕರ್ಯವನ್ನು ಉಂಟುಮಾಡಬಹುದು. ಊಟದ ಸಮಯದ ಬಗ್ಗೆ ಔಷಧಶಾಸ್ತ್ರಜ್ಞರನ್ನು ಕೇಳಿ.",
+      "source_ids": [
+        "SRC_FIXTURE_04"
+      ],
+      "review_status": "UNVERIFIED_SAMPLE"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+id,molecule_a,molecule_b,severity,plain_advice_en,plain_advice_kn,source_ids,review_status
+INT_EXAMPLE_01,ExampleMoleculeA,ExampleMoleculeB,major,"[Team-verified English plain advice]","[Team-verified Kannada plain advice]",SRC_01,DRAFT

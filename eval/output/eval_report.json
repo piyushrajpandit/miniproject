@@ -1,0 +1,21 @@
+{
+  "dataset_mode": "debug",
+  "medicines_count": 8,
+  "interactions_count": 4,
+  "identification": {
+    "evaluated_in_db": 8,
+    "top1_accuracy": 1.0,
+    "top3_accuracy": 1.0,
+    "negative_samples": 1,
+    "false_positives": 0,
+    "avg_matcher_ms": 17.486
+  },
+  "interactions": {
+    "curated_pairs_count": 4,
+    "recall": 1.0,
+    "non_interacting_pairs_checked": 24,
+    "false_alerts": 0
+  },
+  "faithfulness_audit_csv": "eval/output/faithfulness_audit.csv",
+  "capture_to_speech_latency_note": "Log real device OCR + /api/explain + TTS start times in latency_log.csv during field testing."
+}
